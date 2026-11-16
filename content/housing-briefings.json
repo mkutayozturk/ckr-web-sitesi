@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-09T05:24:20.269Z",
+  "updated_at": "2026-11-16T05:45:54.051Z",
   "items": [
     {
       "id": "karacaoren-100000-kentsel-gelisme-aski-2026",
@@ -40,28 +40,24 @@
     },
     {
       "id": "canakkale-meclis-gundemi-2026-11-04-imar",
-      "title": "ÖNEMLİ · Karacaören, Güzelyalı ve Arslanca’daki imar teklifleri 4 Kasım Belediye Meclisi gündemine alındı.",
-      "summary": "Karacaören-Işıklar trafo/yeşil alanı, Güzelyalı 254 ada 1 çevresi yol düzeni ve Arslanca’daki ticaret-turizm ile diğer plan değişiklikleri görüşülecek; henüz kesinleşmiş plan kararı yok.",
+      "title": "ÖNEMLİ · Karacaören’deki okçuluk kompleksi teklifi iki belediye komisyonuna sevk edildi.",
+      "summary": "Karacaören 268 ada 1 parsel bitişiğindeki yaklaşık 5.000 m² rekreasyon alanında ortak hizmet projesi olarak okçuluk kompleksi yapılmasına ilişkin başkanlık yetkisi teklifi, Sosyal İşler ve İmar Komisyonlarına gönderildi; nihai yetki kararı henüz yok.",
       "event_date": "2026-11-04",
-      "published_at": "2026-10-30",
-      "expires_at": "2026-11-10",
-      "category": "İmar ve plan",
-      "status": "Meclis gündemi · teklif aşaması",
+      "published_at": null,
+      "expires_at": "2026-12-31",
+      "category": "Proje ve imar",
+      "status": "Meclis kararı · komisyon incelemesinde",
       "source_name": "Çanakkale Belediyesi",
-      "source_url": "https://www.canakkale.bel.tr/tr/sayfa/1190-belediye-meclis-gundemi/12024-04112026-tarihli-meclis-gundemi",
+      "source_url": "https://canakkale.bel.tr/tr/sayfa/1192-meclis-karar-ozetleri/12075-2026-kasim-olagan-meclis-toplantisina-ait-1-nolu-karar-ozetleri",
       "body": [
-        "4 Kasım 2026 gündeminde Karacaören 268 ada 1 yanındaki yaklaşık 5.000 m² rekreasyon alanında okçuluk kompleksi için yetki; Işıklar ve Karacaören’de trafo ve eşdeğer yeşil alan; Güzelyalı 254 ada 1 çevresinde yol düzeni teklifleri yer alıyor.",
-        "Arslanca’da 1128 ada 1 yanındaki regülatör alanı, 1425 ada 5 parselde ticaret-turizm kullanımı ve 1104 ada 1, 2, 4, 5 parseller için plan değişiklikleri de gündemde.",
-        "Bunlar gündem/teklif aşamasındadır. Meclis kararı, varsa komisyon süreci ve sonrasında askı-kesinleşme görülmeden yürürlükte plan değişikliği gibi değerlendirilmemelidir."
+        "Çanakkale Belediye Meclisinin 145 sayılı kararıyla, belediye mülkiyetindeki Karacaören 268 ada 1 parselin bitişiğindeki yaklaşık 5.000 m² rekreasyon alanında okçuluk spor kompleksi yapılabilmesi için Belediye Başkanına yetki verilmesi teklifi Sosyal İşler ve İmar Komisyonlarına havale edildi.",
+        "Karar, projenin kesinleştiği veya alanın yapılaşma hakkının değiştiği anlamına gelmiyor; komisyon raporları ve ardından alınacak nihai meclis kararı beklenmeli."
       ],
-      "buyer": "Karacaören, Güzelyalı ve Arslanca’daki ilgili portföylerde mevcut planı esas alın; satış vaadi öncesi 4 Kasım kararını ve sonraki askıyı bekleyin.",
-      "seller": "Teklifleri kesinleşmiş kullanım veya emsal artışı gibi pazarlamayın; parselin doğrudan mı yoksa yalnızca yakın çevreden mi etkilendiğini ayırın.",
-      "investor": "Meclis kararından sonra plan paftası ve plan notlarını inceleyin; yol, yeşil alan ve trafo düzenlemelerinin net parsel alanına etkisini harita üzerinden test edin.",
+      "buyer": "Yakın çevrede arsa alırken projeyi kesinleşmiş değer artışı unsuru gibi kabul etmeyin; komisyon ve nihai meclis kararını izleyin.",
+      "seller": "Portföy sunumunda yalnızca teklifin komisyon incelemesinde olduğunu belirtin; kesin proje veya başlangıç tarihi vermeyin.",
+      "investor": "Rekreasyon alanı çevresindeki kullanım ve erişim etkisi ancak proje kapsamı ile nihai yetki kararı açıklandığında ölçülebilir.",
       "topics": [
         "arsa",
-        "konut",
-        "dukkan",
-        "satis",
         "mevzuat"
       ],
       "regions": [
@@ -72,22 +68,6 @@
           "district": "Merkez",
           "settlement": "Karacaören",
           "label": "Çanakkale Merkez / Karacaören"
-        },
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Merkez",
-          "settlement": "Güzelyalı",
-          "label": "Çanakkale Merkez / Güzelyalı"
-        },
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Merkez",
-          "settlement": "Arslanca",
-          "label": "Çanakkale Merkez / Arslanca"
         }
       ]
     },
@@ -161,110 +141,6 @@
           "district": "Merkez",
           "settlement": "Çınarlı",
           "label": "Çanakkale Merkez / Çınarlı"
-        }
-      ]
-    },
-    {
-      "id": "tcmb-ppk-2026-10-22",
-      "title": "ÖNEMLİ · TCMB politika faizini yüzde 37’den yüzde 36’ya indirdi.",
-      "summary": "Politika faizi yüzde 36’ya indirildi; TCMB’nin 30 Ekim özetine göre konut kredisi faizi 16 Ekim haftasında yüzde 41,5’e geriledi, ancak banka teklifleri hâlâ müşteri ve konut bazında ayrışıyor.",
-      "event_date": "2026-10-22",
-      "published_at": "2026-10-22",
-      "expires_at": "2026-12-10",
-      "category": "Konut finansmanı",
-      "status": "PPK kararı · 30 Ekim toplantı özeti",
-      "source_name": "Türkiye Cumhuriyet Merkez Bankası",
-      "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb%2Btr/main%2Bmenu/duyurular/basin/2026/duy2026-45",
-      "body": [
-        "TCMB, 22 Ekim 2026 tarihli kararla bir hafta vadeli repo ihale faizini yüzde 37’den yüzde 36’ya indirdi. Gecelik borç verme faizi yüzde 39’a, borçlanma faizi yüzde 34,5’e çekildi.",
-        "30 Ekim 2026’da yayımlanan PPK Toplantı Özeti’ne göre konut kredisi faiz oranı, 11 Eylül haftasına kıyasla 43 baz puan azalarak 16 Ekim haftasında yüzde 41,5 oldu.",
-        "Bu oran haftalık ağırlıklı ortalamadır; tek tek bankaların aylık teklif oranı değildir. Kredi-değer oranı, vade, sigorta ve müşteri profili toplam maliyeti ayrıca değiştirir."
-      ],
-      "buyer": "Peşinat ve vadeyi sabitlemeden önce aynı gün içinde birden fazla bankadan toplam geri ödeme ve aylık taksit teklifi alın; yalnızca ilan edilen aylık orana bakmayın.",
-      "seller": "Faiz indiriminin talebi hemen artıracağını varsaymayın; krediye bağımlı alıcıların gerçek onay limitini ve teklif hızını izleyin.",
-      "investor": "Finansman senaryolarını güncel banka oranlarıyla yenileyin; politika faizindeki bir puanlık düşüşü doğrudan konut kredisine veya fiyata eşitlemeyin.",
-      "topics": [
-        "konut",
-        "satis",
-        "finansman"
-      ],
-      "regions": [
-        {
-          "scope": "province",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "label": "Çanakkale il geneli"
-        }
-      ]
-    },
-    {
-      "id": "kepez-hamidiye-506-2-satis-2026-11",
-      "title": "ÖNEMLİ · Kepez Hamidiye 506 ada 2 parseldeki ticaret arsası yeniden satış ihalesine çıkarıldı.",
-      "summary": "2.428,14 m² ticaret alanı arsası için 75 milyon TL muhammen bedelle 12 Kasım 2026’da kapalı teklif ihalesi yapılacak.",
-      "event_date": "2026-11-12",
-      "published_at": "2026-10-24",
-      "expires_at": "2026-11-15",
-      "category": "Taşınmaz satışı",
-      "status": "İhale ilanı",
-      "source_name": "Resmî Gazete · Kepez Belediyesi",
-      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/10/20261024-3-7.pdf",
-      "body": [
-        "Kepez Belediyesi, Hamidiye Mahallesi 506 ada 2 parseldeki 2.428,14 m² arsayı 12 Kasım 2026 saat 11.00’de kapalı teklif usulüyle satışa çıkarıyor.",
-        "Taşınmaz ticaret alanında; E=1.00 ve Hmax=18,50 metre koşullarıyla ilan edildi. Muhammen bedel 75.000.000 TL, geçici teminat 2.250.000 TL; evrak teslimi 11 Kasım saat 17.00’de sona eriyor.",
-        "Bu bir satış ilanıdır; ihale sonucu kesinleşmeden mülkiyet devri veya proje başlangıcı oluşmuş sayılmaz. Yaklaşık ilan birim değeri 30.888 TL/m² olup, piyasa değeri yerine geçmez."
-      ],
-      "buyer": "Teklif öncesinde tapu ve güncel imar çapını, plan notlarını, KDV/harçları ve ticari geliştirme için toplam yatırım bütçesini birlikte inceleyin.",
-      "seller": "Yakın ticari arsalarda 75 milyon TL’yi gerçekleşmiş satış emsali değil, belediyenin ihale başlangıç değeri olarak gösterin.",
-      "investor": "Emsal hesabının yanı sıra otopark, çekme mesafesi, zemin-bodrum kullanımı ve olası proje gelirini senaryolarla test edin.",
-      "topics": [
-        "arsa",
-        "dukkan",
-        "satis"
-      ],
-      "regions": [
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Merkez",
-          "settlement": "Kepez / Hamidiye",
-          "label": "Çanakkale Merkez / Kepez / Hamidiye"
-        }
-      ]
-    },
-    {
-      "id": "canakkale-cevatpasa-589-57-kat-karsiligi",
-      "title": "Cevatpaşa 589 ada 57 parsel için kat karşılığı konut ihalesi ilan edildi.",
-      "summary": "288,17 m² belediye parselinde dört katlı konut yapım işi için 11 Kasım 2026’da ihale yapılacak; ilan arsa satışı değildir.",
-      "event_date": "2026-11-11",
-      "published_at": "2026-10-14",
-      "expires_at": "2026-11-15",
-      "category": "Yeni proje",
-      "status": "İhale ilanı",
-      "source_name": "Çanakkale Belediyesi",
-      "source_url": "https://www.canakkale.bel.tr/tr/sayfa/1425-ihale-ilanlari/256-dosyalar",
-      "body": [
-        "Çanakkale Belediyesi, Cevatpaşa Mahallesi 589 ada 57 parselde dört katlı konut yapımını kat karşılığı modelle ihale edecek. Parsel yüzölçümü 288,17 m², ilandaki tahmini yapım bedeli 31.861.000 TL.",
-        "İhale 11 Kasım 2026 saat 14.00 için duyuruldu. Bu ilan arsa satışı, bağımsız bölüm satışı veya tamamlanmış proje teslimi anlamına gelmiyor.",
-        "İhale sonucu ve sözleşme kesinleşmeden üretilecek bağımsız bölüm sayısı, belediye payı, takvim ve piyasa etkisi kesin kabul edilmemelidir."
-      ],
-      "buyer": "Satışa sunulmuş bir proje gibi değerlendirmeyin; ileride bağımsız bölüm satışı olursa ruhsat, yüklenici ve tapu durumunu ayrıca doğrulayın.",
-      "seller": "Yakındaki konutlar için bu ihaleyi tamamlanmış yeni arz gibi fiyatlamayın; ihale sonucu ve uygulama başlangıcını izleyin.",
-      "investor": "İhale şartnamesindeki paylaşım ve proje koşullarını incelemeden arsa ya da proje emsali üretmeyin.",
-      "topics": [
-        "arsa",
-        "konut",
-        "satis",
-        "mevzuat"
-      ],
-      "regions": [
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Merkez",
-          "settlement": "Cevatpaşa",
-          "label": "Çanakkale Merkez / Cevatpaşa"
         }
       ]
     },
@@ -450,6 +326,108 @@
           "district": "Merkez",
           "settlement": "Karacaören / Cevatpaşa",
           "label": "Çanakkale Merkez / Karacaören-Kent Park"
+        }
+      ]
+    },
+    {
+      "id": "balikesir-canakkale-cdp-tarim-hukumleri-2026-10-24",
+      "title": "ÖNEMLİ · Çanakkale genelindeki tarım alanı yapılaşma hükümleri üst ölçek planda değişti ve askıya çıktı.",
+      "summary": "Balıkesir-Çanakkale 1/100.000 Çevre Düzeni Planının “4. Tanımlar” ve “8.20 Tarım Alanları” hükümlerindeki değişiklik 24 Ekim’de onaylandı; 10 Kasım–10 Aralık arasında askıda.",
+      "event_date": "2026-10-24",
+      "published_at": "2026-11-10",
+      "expires_at": "2026-12-10",
+      "category": "İmar ve plan",
+      "status": "Onaylı plan hükmü · askıda",
+      "source_name": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+      "source_url": "https://mpgm.csb.gov.tr/balikesir-canakkale-planlama-bolgesi-1-100-000-olcekli-cevre-duzeni-plani-82273",
+      "body": [
+        "Bakanlık, Balıkesir-Çanakkale Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının “4. Tanımlar” ve “8.20 Tarım Alanları” başlıklarındaki hüküm değişikliğini 24 Ekim 2026’da onayladı; belgeler 10 Kasım’dan itibaren 30 gün süreyle askıya çıkarıldı.",
+        "Değişiklik il genelindeki tarım parsellerinde tarımsal amaçlı yapı ve izin değerlendirmelerini etkileyebilir. Ancak üst ölçek karar, tek başına konut imarı veya ruhsat hakkı oluşturmaz; parsel bazında 5403 sayılı Kanun, Tarım ve Orman görüşü, alt ölçek plan ve ruhsat koşulları birlikte incelenmelidir.",
+        "Askı belgelerindeki eski-yeni hüküm karşılaştırması yapılmadan belirli bir parsel için emsal, yükseklik veya yapı hakkı sonucu çıkarılmamalıdır."
+      ],
+      "buyer": "Tarla alımında satıcının “yapı hakkı arttı” açıklamasıyla yetinmeyin; parselin tarım sınıfını ve yeni 8.20 hükmünün uygulanmasını ilgili idareden yazılı teyit edin.",
+      "seller": "Yeni hükmü konut imarı veya otomatik ruhsat gibi pazarlamayın; doğrulanmış tarımsal kullanım ve izin koşullarını ayrı anlatın.",
+      "investor": "Tarımsal tesis yatırımlarında kapasite, kurum görüşü ve ruhsat dosyası yeni hüküm metnine göre yeniden kontrol edilmeli; askı süresi içindeki itiraz ihtimali hesaba katılmalıdır.",
+      "topics": [
+        "arsa",
+        "tarla",
+        "mevzuat"
+      ],
+      "regions": [
+        {
+          "scope": "province",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "label": "Çanakkale ili geneli"
+        }
+      ]
+    },
+    {
+      "id": "gelibolu-yazicizade-toki-160-konut-ihale-2026",
+      "title": "ÖNEMLİ · TOKİ, Gelibolu Yazıcızade’de 160 konut ve sosyal tesis için yapım ihalesine çıktı.",
+      "summary": "160 konut, bir sosyal tesis, altyapı ve çevre düzenlemesini kapsayan açık ihale 16 Aralık 2026 saat 11.30’da yapılacak; iş süresi yer tesliminden itibaren 450 gün.",
+      "event_date": "2026-12-16",
+      "published_at": null,
+      "expires_at": "2026-12-16",
+      "category": "Yeni konut projesi",
+      "status": "Yapım ihalesi",
+      "source_name": "Toplu Konut İdaresi Başkanlığı",
+      "source_url": "https://www.toki.gov.tr/ihale-tarihleri/14875",
+      "body": [
+        "TOKİ, Gelibolu Yazıcızade Mahallesi’nde tünel kalıp sistemiyle 160 konut, konvansiyonel kalıp sistemiyle bir sosyal tesis ile altyapı ve çevre düzenlemesi yapımı için açık ihale ilanı yayımladı.",
+        "İhale 16 Aralık 2026 saat 11.30’da elektronik teklif yöntemiyle yapılacak; İKN 2026/2120507 ve sözleşme sonrası iş süresi yer tesliminden itibaren 450 takvim günü.",
+        "Bu aşama satış veya hak sahipliği ilanı değildir. Konutların satış koşulları, teslim takvimi ve çevredeki arz etkisi ancak ihale sonucu, sözleşme ve ilerleyen TOKİ duyurularıyla netleşecektir."
+      ],
+      "buyer": "Yazıcızade’de mevcut konut karşılaştırmalarında orta vadeli yeni arzı dikkate alın; henüz satış fiyatı veya başvuru koşulu açıklanmış gibi işlem yapmayın.",
+      "seller": "Portföy fiyatlamasında projeyi yakın vadede teslim edilmiş 160 konut gibi saymayın; ihale ve 450 günlük yapım sürecini açıkça belirtin.",
+      "investor": "İhale sonucu ve yer tesliminden sonra şantiye ilerlemesi, konut tipi ve satış modeli netleşmeden kira ya da satış getirisi varsayımı kurmayın.",
+      "topics": [
+        "konut"
+      ],
+      "regions": [
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Gelibolu",
+          "settlement": "Yazıcızade",
+          "label": "Gelibolu / Yazıcızade"
+        }
+      ]
+    },
+    {
+      "id": "kucukkuyu-mihli-379-6-378-3-belediye-hissesi-2026",
+      "title": "Mıhlı’daki iki gelişme konut parselinde belediye hisselerinin satışı için encümene yetki verildi.",
+      "summary": "Küçükkuyu Belediye Meclisi, Mıhlı 379 ada 6 ve 378 ada 3 parsellerdeki küçük belediye hisselerinin bedel takdiriyle satışı için encümene oy birliğiyle yetki verdi.",
+      "event_date": "2026-11-06",
+      "published_at": "2026-11-12",
+      "expires_at": "2027-02-28",
+      "category": "Taşınmaz ve hisse satışı",
+      "status": "Meclis onayı · encümen uygulaması bekleniyor",
+      "source_name": "Küçükkuyu Belediyesi",
+      "source_url": "https://www.kucukkuyu.bel.tr/2026-yili-kasim-ayi-2-birlesim-meclis-kararlari-ilani/",
+      "body": [
+        "Meclisin 2026/113 ve 2026/114 sayılı kararlarıyla, Mıhlı 379 ada 6 parseldeki 1531/132982 ve 378 ada 3 parseldeki 2993/138939 belediye hisselerinin talep sahiplerine bedel takdir edilerek satılabilmesi için Belediye Encümenine yetki verildi.",
+        "379 ada 6 parsel 2.659,64 m², 378 ada 3 parsel 1.389,39 m²; her ikisi de 1/1000 planda ayrık nizam iki kat, TAKS 0,20 ve KAKS 0,40 gelişme konut alanı olarak tarif edildi.",
+        "Meclis kararı satış yetkisini oluşturdu; kesin bedel ve tapu devri encümen uygulamasıyla netleşecektir."
+      ],
+      "buyer": "Bu iki parselde pay veya bağımsız bölüm bağlantılı işlem varsa belediye hissesi satış bedelinin ve tapu devrinin tamamlanıp tamamlanmadığını kontrol edin.",
+      "seller": "İmar koşullarını belgeleyebilirsiniz ancak belediye hissesinin devri sonuçlanmadan tam mülkiyet veya satış tamamlandı ifadesi kullanmayın.",
+      "investor": "Küçük belediye hisselerinin tasfiyesi proje uygulanabilirliğini kolaylaştırabilir; yine de encümen bedeli, hisse devri ve güncel çap/imar belgesi görülmeden karar vermeyin.",
+      "topics": [
+        "arsa",
+        "konut",
+        "satis",
+        "mevzuat"
+      ],
+      "regions": [
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Ayvacık",
+          "settlement": "Mıhlı",
+          "label": "Ayvacık / Küçükkuyu / Mıhlı"
         }
       ]
     }
