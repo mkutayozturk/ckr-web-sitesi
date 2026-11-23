@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-16T05:45:54.051Z",
+  "updated_at": "2026-11-23T05:12:17.703Z",
   "items": [
     {
       "id": "karacaoren-100000-kentsel-gelisme-aski-2026",
@@ -25,39 +25,6 @@
         "arsa",
         "konut",
         "satis",
-        "mevzuat"
-      ],
-      "regions": [
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Merkez",
-          "settlement": "Karacaören",
-          "label": "Çanakkale Merkez / Karacaören"
-        }
-      ]
-    },
-    {
-      "id": "canakkale-meclis-gundemi-2026-11-04-imar",
-      "title": "ÖNEMLİ · Karacaören’deki okçuluk kompleksi teklifi iki belediye komisyonuna sevk edildi.",
-      "summary": "Karacaören 268 ada 1 parsel bitişiğindeki yaklaşık 5.000 m² rekreasyon alanında ortak hizmet projesi olarak okçuluk kompleksi yapılmasına ilişkin başkanlık yetkisi teklifi, Sosyal İşler ve İmar Komisyonlarına gönderildi; nihai yetki kararı henüz yok.",
-      "event_date": "2026-11-04",
-      "published_at": null,
-      "expires_at": "2026-12-31",
-      "category": "Proje ve imar",
-      "status": "Meclis kararı · komisyon incelemesinde",
-      "source_name": "Çanakkale Belediyesi",
-      "source_url": "https://canakkale.bel.tr/tr/sayfa/1192-meclis-karar-ozetleri/12075-2026-kasim-olagan-meclis-toplantisina-ait-1-nolu-karar-ozetleri",
-      "body": [
-        "Çanakkale Belediye Meclisinin 145 sayılı kararıyla, belediye mülkiyetindeki Karacaören 268 ada 1 parselin bitişiğindeki yaklaşık 5.000 m² rekreasyon alanında okçuluk spor kompleksi yapılabilmesi için Belediye Başkanına yetki verilmesi teklifi Sosyal İşler ve İmar Komisyonlarına havale edildi.",
-        "Karar, projenin kesinleştiği veya alanın yapılaşma hakkının değiştiği anlamına gelmiyor; komisyon raporları ve ardından alınacak nihai meclis kararı beklenmeli."
-      ],
-      "buyer": "Yakın çevrede arsa alırken projeyi kesinleşmiş değer artışı unsuru gibi kabul etmeyin; komisyon ve nihai meclis kararını izleyin.",
-      "seller": "Portföy sunumunda yalnızca teklifin komisyon incelemesinde olduğunu belirtin; kesin proje veya başlangıç tarihi vermeyin.",
-      "investor": "Rekreasyon alanı çevresindeki kullanım ve erişim etkisi ancak proje kapsamı ile nihai yetki kararı açıklandığında ölçülebilir.",
-      "topics": [
-        "arsa",
         "mevzuat"
       ],
       "regions": [
@@ -105,42 +72,6 @@
           "district": "Çan",
           "settlement": "Atatürk",
           "label": "Çan / Atatürk"
-        }
-      ]
-    },
-    {
-      "id": "cinarli-288-18-madde-aski-2026",
-      "title": "Çınarlı 288 ada 2-6 parsellerin parselasyon planı ve dağıtım cetveli askıya çıktı.",
-      "summary": "30 Eylül 2026 tarihli 436 sayılı Encümen kararıyla onaylanan 18. madde uygulaması 19 Ekim’den itibaren bir ay süreyle inceleme ve itiraza açıldı.",
-      "event_date": "2026-10-19",
-      "published_at": "2026-10-22",
-      "expires_at": "2026-11-19",
-      "category": "Parselasyon ve 18. madde",
-      "status": "Onaylı parselasyon · askıda",
-      "source_name": "Çanakkale Belediyesi",
-      "source_url": "https://www.canakkale.bel.tr/tr/sayfa/1346-imar-aski-panosu/772-2026-imar-aski-panosu",
-      "body": [
-        "Çınarlı’da H16C18A3A-H16C18A3D paftaları, 288 ada 2, 3, 4, 5 ve 6 parseller için hazırlanan parselasyon planı ve dağıtım cetveli Belediye Encümeninin 30 Eylül 2026 tarihli 436 sayılı kararıyla onaylandı.",
-        "İlan metnine göre plan 19 Ekim’den itibaren bir ay süreyle askıda; askı sonrasında tescil için Tapu Sicil Müdürlüğüne gönderilecek.",
-        "Askı tamamlanmadan ve tapu tescili görülmeden yeni parsel numarası, net alan ve cephe kesinleşmiş kabul edilmemelidir."
-      ],
-      "buyer": "Bu parsellerde mevcut tapuyu dağıtım cetveliyle karşılaştırın; DOP, tahsis edilen yeni parsel ve varsa itirazı görmeden işlem tamamlamayın.",
-      "seller": "İlanda eski ada-parsel ile muhtemel yeni tahsisi birbirinden ayırın; askı ve tescil durumunu alıcıya yazılı bildirin.",
-      "investor": "Fizibiliteyi eski brüt alanla değil, dağıtım cetveli ve tescil sonrası net parsel üzerinden güncelleyin.",
-      "topics": [
-        "arsa",
-        "konut",
-        "satis",
-        "mevzuat"
-      ],
-      "regions": [
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Merkez",
-          "settlement": "Çınarlı",
-          "label": "Çanakkale Merkez / Çınarlı"
         }
       ]
     },
@@ -396,24 +327,126 @@
       ]
     },
     {
-      "id": "kucukkuyu-mihli-379-6-378-3-belediye-hissesi-2026",
-      "title": "Mıhlı’daki iki gelişme konut parselinde belediye hisselerinin satışı için encümene yetki verildi.",
-      "summary": "Küçükkuyu Belediye Meclisi, Mıhlı 379 ada 6 ve 378 ada 3 parsellerdeki küçük belediye hisselerinin bedel takdiriyle satışı için encümene oy birliğiyle yetki verdi.",
-      "event_date": "2026-11-06",
-      "published_at": "2026-11-12",
-      "expires_at": "2027-02-28",
-      "category": "Taşınmaz ve hisse satışı",
-      "status": "Meclis onayı · encümen uygulaması bekleniyor",
-      "source_name": "Küçükkuyu Belediyesi",
-      "source_url": "https://www.kucukkuyu.bel.tr/2026-yili-kasim-ayi-2-birlesim-meclis-kararlari-ilani/",
+      "id": "canakkale-konut-satislari-2026-10",
+      "title": "ÖNEMLİ · Çanakkale’de ekim konut satışları geçen yılın aynı ayına göre %41,1 geriledi.",
+      "summary": "Ekim 2026’da toplam 894 konut satıldı; ikinci el satış 528, ipotekli satış 149 oldu. Ekim 2025’e göre toplam satış %41,1, ikinci el %43,5, ipotekli satış %23,6 azaldı.",
+      "event_date": "2026-10-31",
+      "published_at": "2026-11-17",
+      "expires_at": "2026-12-17",
+      "category": "Konut satışları",
+      "status": "Doğrulanmış resmî istatistik",
+      "source_name": "Türkiye İstatistik Kurumu",
+      "source_url": "https://veriportali.tuik.gov.tr/tr/press/58348",
       "body": [
-        "Meclisin 2026/113 ve 2026/114 sayılı kararlarıyla, Mıhlı 379 ada 6 parseldeki 1531/132982 ve 378 ada 3 parseldeki 2993/138939 belediye hisselerinin talep sahiplerine bedel takdir edilerek satılabilmesi için Belediye Encümenine yetki verildi.",
-        "379 ada 6 parsel 2.659,64 m², 378 ada 3 parsel 1.389,39 m²; her ikisi de 1/1000 planda ayrık nizam iki kat, TAKS 0,20 ve KAKS 0,40 gelişme konut alanı olarak tarif edildi.",
-        "Meclis kararı satış yetkisini oluşturdu; kesin bedel ve tapu devri encümen uygulamasıyla netleşecektir."
+        "TÜİK verilerine göre Çanakkale ilinde Ekim 2026’da 894 konut satıldı. Bunun 366’sı ilk el, 528’i ikinci el ve 149’u ipotekli satıştı.",
+        "Ekim 2025’teki 1.519 toplam, 934 ikinci el ve 195 ipotekli satışla karşılaştırıldığında yıllık değişim sırasıyla %41,1, %43,5 ve %23,6 düşüşe işaret ediyor. Ocak-Ekim toplamı da 11.295’ten 10.064’e gerileyerek %10,9 azaldı.",
+        "Veri il toplamıdır; Merkez, Kepez, Biga veya diğer ilçeler için ayrı satış adedi açıklamaz. İşlem sayısındaki düşüş tek başına fiyat düşüşü anlamına gelmez."
       ],
-      "buyer": "Bu iki parselde pay veya bağımsız bölüm bağlantılı işlem varsa belediye hissesi satış bedelinin ve tapu devrinin tamamlanıp tamamlanmadığını kontrol edin.",
-      "seller": "İmar koşullarını belgeleyebilirsiniz ancak belediye hissesinin devri sonuçlanmadan tam mülkiyet veya satış tamamlandı ifadesi kullanmayın.",
-      "investor": "Küçük belediye hisselerinin tasfiyesi proje uygulanabilirliğini kolaylaştırabilir; yine de encümen bedeli, hisse devri ve güncel çap/imar belgesi görülmeden karar vermeyin.",
+      "buyer": "Pazarlıkta il genelindeki işlem yavaşlamasını referans alın; yine de mahalle, bina yaşı ve emsal satışlar görülmeden tek oranla fiyat sonucu çıkarmayın.",
+      "seller": "Uzayan satış süresi ve daha seyrek alıcı trafiğine karşı ilan fiyatını güncel rakip ve gerçekleşmiş emsallerle test edin; Ekim düşüşünü otomatik değer kaybı gibi yorumlamayın.",
+      "investor": "İkinci el satışlardaki daha sert düşüşü likidite riski olarak izleyin; çıkış süresi ve finansman maliyeti için daha temkinli senaryo kullanın.",
+      "topics": [
+        "konut",
+        "satis",
+        "finansman"
+      ],
+      "regions": [
+        {
+          "scope": "province",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "label": "Çanakkale ili geneli"
+        }
+      ]
+    },
+    {
+      "id": "tr22-kfe-yeni-kiraci-kira-endeksi-2026-10",
+      "title": "ÖNEMLİ · Balıkesir–Çanakkale konut fiyat artışı Türkiye ortalamasının altında kaldı.",
+      "summary": "TCMB’nin Ekim 2026 verisinde TR22 Konut Fiyat Endeksi 235,55; yıllık artış %15,3 oldu. Aynı bölgenin yeni kiracı kira endeksindeki yıllık artış %17,9’a ulaştı.",
+      "event_date": "2026-10-31",
+      "published_at": "2026-11-17",
+      "expires_at": "2026-12-17",
+      "category": "Fiyat ve kira eğilimi",
+      "status": "Doğrulanmış resmî endeks",
+      "source_name": "Türkiye Cumhuriyet Merkez Bankası",
+      "source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%20TR/Main%20Page%20Site%20Area/Veriler/Konut%20Fiyat%20Endeksi",
+      "body": [
+        "TCMB Ekim 2026 verisinde Balıkesir ve Çanakkale’yi birlikte kapsayan TR22 Konut Fiyat Endeksi 235,55 oldu; yıllık nominal artış %15,3 ile Türkiye ortalaması olan %21,1’in altında kaldı.",
+        "TR22 yeni kiracı kira endeksindeki yıllık artış %17,9 oldu. Bu seri mevcut kiracının yasal artış oranı veya tek bir taşınmazın kira getirisi değildir.",
+        "Endeks iki ili birlikte ölçer; Çanakkale ilçeleri ve mahalleleri için doğrudan fiyat ya da kira seviyesi olarak kullanılamaz."
+      ],
+      "buyer": "Bölgesel artış hızının yavaşlamasını fiyat müzakeresinde yardımcı gösterge olarak kullanın; taşınmaz değerini yine yerel gerçekleşmiş emsallerle kurun.",
+      "seller": "TR22 oranını ilana doğrudan zam olarak uygulamayın; mahallenin arzı, binanın niteliği ve ilan yaşıyla birlikte değerlendirin.",
+      "investor": "Yeni kiracı kira artışının fiyat artışından yüksek olması getiriyi destekleyebilir; fakat boşluk süresi, aidat, bakım ve yerel kira seviyesi ayrıca hesaplanmalı.",
+      "topics": [
+        "konut",
+        "satis",
+        "kira"
+      ],
+      "regions": [
+        {
+          "scope": "province",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "label": "TR22 Balıkesir–Çanakkale bölgesi"
+        }
+      ]
+    },
+    {
+      "id": "ezine-balikli-136-4-126-1-plan-aski-2026",
+      "title": "Ezine Balıklı’da ticaret ve teknik altyapı kullanımlarını düzenleyen plan değişikliği askıya çıktı.",
+      "summary": "Balıklı Köyü 136 ada 4, 126 ada 1 ve tescil harici alana ilişkin 1/1000 plan değişikliği 5 Kasım’da onaylandı; 18 Kasım–18 Aralık 2026 arasında askıda.",
+      "event_date": "2026-11-05",
+      "published_at": "2026-11-18",
+      "expires_at": "2026-12-18",
+      "category": "İmar ve plan",
+      "status": "Onaylı plan değişikliği · askıda",
+      "source_name": "Ezine Belediyesi",
+      "source_url": "https://www.ezine.bel.tr/index.php/duyurular/canakkale-ili-ezine-ilcesi-balikli-koyu-136-ada-4-parsel-126-ada-1-parsel-ile-tescil-harici-alan-icin-hazirlanan-11000-olcekli-uygulama-imar-plani-degisikligi",
+      "body": [
+        "UİP-171155083 numaralı 1/1000 ölçekli uygulama imar planı değişikliği Ezine Belediye Meclisinin 5 Kasım 2026 tarihli 2026/88 sayılı kararıyla onaylandı ve 18 Kasım–18 Aralık 2026 arasında askıya çıkarıldı.",
+        "Plan paftasında ticaret alanı için E=1,20 ve en çok 4 kat koşulu; yoldan 5 metre, komşu parsel ve yeşil alandan 3 metre çekme mesafesi gösteriliyor. Teknik altyapı alanında yapılaşma koşullarının onaylı avan projeye göre belirleneceği belirtiliyor.",
+        "Askı bitmeden itirazlar ve kesinleşme durumu görülmeli; tescil harici alan ile parsel sınırları güncel çap ve imar durumuyla eşleştirilmeden net yapılaşabilir alan hesabı yapılmamalı."
+      ],
+      "buyer": "136/4 veya 126/1’de alım öncesi pafta, plan notu, askı itirazı, güncel imar durumu ve tescil harici alanla sınır ilişkisini yazılı doğrulayın.",
+      "seller": "E=1,20 ve dört kat bilgisini askıdaki planın koşulu olarak aktarın; kesin ruhsat veya net inşaat alanı gibi sunmayın.",
+      "investor": "Ticaret alanı fizibilitesinde çekme mesafeleri, terkler ve teknik altyapı alanının avan proje koşulunu birlikte hesaba katın.",
+      "topics": [
+        "arsa",
+        "dukkan",
+        "satis",
+        "mevzuat"
+      ],
+      "regions": [
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Ezine",
+          "settlement": "Balıklı",
+          "label": "Ezine / Balıklı"
+        }
+      ]
+    },
+    {
+      "id": "can-osmanefendi-istiklal-1-etap-18-madde-aski-2026",
+      "title": "Çan Osmanefendi–İstiklal 1. etapta 26 parseli kapsayan 18. madde uygulaması askıya çıktı.",
+      "summary": "Yaklaşık 126.390 m² alandaki parselasyon ve dağıtım cetvelleri 20 Ekim tarihli 209 sayılı Encümen kararıyla onaylandı; 16 Kasım–16 Aralık 2026 arasında askıda ve DOP oranı %44,51139.",
+      "event_date": "2026-11-16",
+      "published_at": "2026-11-16",
+      "expires_at": "2026-12-16",
+      "category": "Parselasyon ve 18. madde",
+      "status": "Onaylı parselasyon · askıda",
+      "source_name": "Çan Belediyesi",
+      "source_url": "https://www.can.bel.tr/osmanefendi-istiklal-1-etap-imar-uygulamasi/",
+      "body": [
+        "Çan Belediyesi, İstiklal Mahallesi 531/14 ve 27, 753/1, 772/23-25, 786/1-2-6-7, 788/1, 792/1 ile Osmanefendi Mahallesi 679/32-33 ve 680/4-7, 9-16 parselleri kapsayan 18. madde uygulamasını askıya çıkardı.",
+        "Yaklaşık 126.390 m² düzenleme sahası için DOP oranı %44,51139 olarak hesaplandı; uygulama gelişme ve mevcut konut alanlarıyla yol, park, dere, trafo ve orman kullanımlarını içeriyor.",
+        "Askı 16 Aralık 2026’da sona erecek. Yeni ada-parseller, tahsis yeri ve net alan dağıtım cetvelinden kontrol edilmeli; askı ve tapu tescili tamamlanmadan eski tapu alanıyla proje hesabı yapılmamalı."
+      ],
+      "buyer": "Listelenen parsellerde kapora veya devirden önce dağıtım cetveli, yeni tahsis, DOP ve varsa itirazı belediyeden alın.",
+      "seller": "Eski ada-parsel ve brüt alanı tek başına pazarlamayın; askıdaki yeni tahsis ve net alan bilgisini alıcıya yazılı açıklayın.",
+      "investor": "Fizibiliteyi DOP sonrası tahsis edilen parsel, cephe, fonksiyon ve donatı etkisine göre yeniden kurun; tescil öncesi tek senaryoya bağlamayın.",
       "topics": [
         "arsa",
         "konut",
@@ -425,9 +458,17 @@
           "scope": "settlement",
           "province": "Çanakkale",
           "province_code": "17",
-          "district": "Ayvacık",
-          "settlement": "Mıhlı",
-          "label": "Ayvacık / Küçükkuyu / Mıhlı"
+          "district": "Çan",
+          "settlement": "İstiklal",
+          "label": "Çan / İstiklal"
+        },
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Çan",
+          "settlement": "Osmanefendi",
+          "label": "Çan / Osmanefendi"
         }
       ]
     }
