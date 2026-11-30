@@ -1,43 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-23T05:12:17.703Z",
+  "updated_at": "2026-11-30T05:49:54.878Z",
   "items": [
-    {
-      "id": "karacaoren-100000-kentsel-gelisme-aski-2026",
-      "title": "ÖNEMLİ · Karacaören’de TOKİ alanını kapsayan üst ölçekli kentsel gelişme planı askıya çıktı.",
-      "summary": "Karacaören 161 ada 57, 162 ada 2, 163 ada 2’nin bir kısmı ve tescil dışı alanı kapsayan yaklaşık 39,3 hektar, 1/100.000 planda kentsel gelişme alanı olarak onaylandı; askı 28 Ekim’de başladı.",
-      "event_date": "2026-10-28",
-      "published_at": "2026-10-28",
-      "expires_at": "2026-11-28",
-      "category": "İmar ve plan",
-      "status": "Onaylı plan · askıda",
-      "source_name": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
-      "source_url": "https://mpgm.csb.gov.tr/balikesir-canakkale-planlama-bolgesi-1-100-000-olcekli-cevre-duzeni-plani-82273",
-      "body": [
-        "Bakanlık, Balıkesir-Çanakkale Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında Karacaören’e ilişkin H16 paftasındaki değişikliği 8 Eylül 2026’da onayladı; ilan 28 Ekim’den itibaren 30 gün süreyle askıya çıktı.",
-        "Plan raporuna göre yaklaşık 393.680 m² büyüklüğündeki TOKİ mülkiyetindeki alan Karacaören 161 ada 57, 162 ada 2, 163 ada 2 parselin bir kısmı ve tescil dışı alandan oluşuyor; üst ölçekte kentsel gelişme alanına alındı.",
-        "Bu karar tek başına parsel bazında yapı ruhsatı veya kesin yapılaşma hakkı vermez. 1/5.000 ve 1/1.000 planlar, parselasyon, donatı dağılımı ve askı itirazları ayrıca izlenmelidir."
-      ],
-      "buyer": "Karacaören’de alım öncesi parselin H16 plan değişikliği sınırında olup olmadığını, alt ölçek planını ve güncel tapu/imar durumunu birlikte doğrulayın.",
-      "seller": "Üst ölçek kararını “hemen imarlı arsa” veya kesin fiyat artışı şeklinde sunmayın; alt ölçek plan ve parselasyon aşamasını açıkça belirtin.",
-      "investor": "Gelişim aksı açısından güçlü bir sinyal olsa da net konut, ticaret ve donatı alanları alt ölçek planlarda belirleneceği için bugünden kesin yapılaşabilir alan hesabı yapmayın.",
-      "topics": [
-        "arsa",
-        "konut",
-        "satis",
-        "mevzuat"
-      ],
-      "regions": [
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Merkez",
-          "settlement": "Karacaören",
-          "label": "Çanakkale Merkez / Karacaören"
-        }
-      ]
-    },
     {
       "id": "dogal-sit-tarimsal-agac-dikimi-ilke-153-2026",
       "title": "ÖNEMLİ · Doğal sit içindeki tarım arazilerinde ağaç dikimi için izin süreci belirli koşullarda sadeleştirildi.",
@@ -103,123 +67,6 @@
           "province": "Çanakkale",
           "province_code": "17",
           "label": "Çanakkale ilindeki organize sanayi bölgeleri"
-        }
-      ]
-    },
-    {
-      "id": "gelibolu-uc-parsel-plan-aski-2026-11-05",
-      "title": "Gelibolu’da Hocahamza ve Yazıcızade’de üç parsel için plan değişiklikleri askıya çıktı.",
-      "summary": "Hocahamza 239 ada 18 ile Yazıcızade 196 ada 9 ve 222 ada 14 parsellerine ait onaylı 1/1000 plan değişiklikleri 5 Kasım’dan itibaren bir ay süreyle askıda.",
-      "event_date": "2026-11-05",
-      "published_at": "2026-11-05",
-      "expires_at": "2026-12-05",
-      "category": "İmar ve plan",
-      "status": "Onaylı plan · askıda",
-      "source_name": "Gelibolu Belediyesi",
-      "source_url": "https://www.gelibolu.bel.tr/Ilanlar",
-      "body": [
-        "Gelibolu Belediye Meclisinin 16 Eylül 2026 tarihli 98, 99 ve 100 sayılı kararlarıyla onaylanan üç ayrı 1/1000 ölçekli uygulama imar planı değişikliği 5 Kasım 2026’da askıya çıkarıldı.",
-        "Dosyalar Hocahamza Mahallesi 239 ada 18 parsel ile Yazıcızade Mahallesi 196 ada 9 ve 222 ada 14 parselleri kapsıyor; askı süresi bir ay.",
-        "Duyuru başlıkları değişikliğin ayrıntılı kullanım ve yapılaşma sonuçlarını tek başına göstermiyor. Eski-yeni pafta ile plan notları karşılaştırılmadan emsal, fonksiyon veya yol etkisi varsayılmamalıdır."
-      ],
-      "buyer": "Bu parsellerde veya yakın çevresinde alım öncesinde eski-yeni paftayı, plan notunu ve askı itirazlarını belediyeden alın.",
-      "seller": "Plan değişikliğini yalnız başlığına dayanarak emsal veya kullanım artışı şeklinde pazarlamayın; kesin içeriği ve askı durumunu açıklayın.",
-      "investor": "Yapılaşabilir alan ve gelir hesabını, değişen fonksiyon, yol-donatı ve çekme koşulları pafta üzerinden doğrulandıktan sonra güncelleyin.",
-      "topics": [
-        "arsa",
-        "konut",
-        "dukkan",
-        "satis",
-        "mevzuat"
-      ],
-      "regions": [
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Gelibolu",
-          "settlement": "Hocahamza",
-          "label": "Gelibolu / Hocahamza"
-        },
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Gelibolu",
-          "settlement": "Yazıcızade",
-          "label": "Gelibolu / Yazıcızade"
-        }
-      ]
-    },
-    {
-      "id": "ayvacik-hamdibey-86-2-3-7-11-plan-aski-2026",
-      "title": "ÖNEMLİ · Ayvacık Hamdibey’de 86 ada 2, 3, 7 ve 11 parsellerin uygulama imar planı askıya çıktı.",
-      "summary": "1/1000 ölçekli Uygulama İmar Planı 6 Kasım-6 Aralık 2026 arasında inceleme ve itiraza açık.",
-      "event_date": "2026-11-06",
-      "published_at": "2026-11-06",
-      "expires_at": "2026-12-06",
-      "category": "İmar ve plan",
-      "status": "Onaylı plan · askıda",
-      "source_name": "Ayvacık Belediyesi",
-      "source_url": "https://canakkaleayvacik.bel.tr/Gundem/HaberDetay/8517",
-      "body": [
-        "Ayvacık Belediye Meclisinin 14 Kasım 2025 tarihli 93 sayılı kararıyla onaylanan Hamdibey Mahallesi 86 ada 2, 3, 7 ve 11 parsellerine ait 1/1000 ölçekli Uygulama İmar Planı 6 Kasım 2026’da askıya çıktı.",
-        "Askı 6 Aralık 2026’da sona erecek. Bu süre, ilgililerin plan paftası ve plan notlarını inceleyip gerekli görürlerse itiraz etmeleri için önem taşıyor.",
-        "Plan kesinleşmeden ve güncel imar durum belgesi alınmadan kullanım kararı, emsal, kat, yol-terk ve ruhsat koşulları kesin hak gibi değerlendirilmemelidir."
-      ],
-      "buyer": "Dört parselden biri veya bitişiğinde alım yapmadan önce güncel imar durum belgesi, pafta, plan notu ve itiraz durumunu yazılı alın.",
-      "seller": "Askıdaki planı kesinleşmiş ruhsat hakkı gibi anlatmayın; askı bitişini ve olası itiraz sürecini açıkça belirtin.",
-      "investor": "TAKS-KAKS, kat, çekme mesafeleri ve yol-terk etkisini resmî paftadan doğrulamadan proje verimliliği hesabı yapmayın.",
-      "topics": [
-        "arsa",
-        "konut",
-        "dukkan",
-        "satis",
-        "mevzuat"
-      ],
-      "regions": [
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Ayvacık",
-          "settlement": "Hamdibey",
-          "label": "Ayvacık / Hamdibey"
-        }
-      ]
-    },
-    {
-      "id": "karacaoren-kent-park-kafeterya-ihale-2026-11",
-      "title": "ÖNEMLİ · Karacaören Kent Park’taki dört kafeterya yeniden yap-işlet-devret ihalesine çıkarıldı.",
-      "summary": "75.629 m² Kent Park içindeki her biri en çok 250 m² dört kafeterya için 10 yıllık kullanım hakkı ihalesi 18 Kasım 2026’da yapılacak.",
-      "event_date": "2026-11-18",
-      "published_at": "2026-11-04",
-      "expires_at": "2026-11-22",
-      "category": "Ticari proje ve kiralama",
-      "status": "İhale ilanı",
-      "source_name": "Resmî Gazete · Çanakkale Belediyesi",
-      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261104-3.htm",
-      "body": [
-        "Cevatpaşa Mahallesi-Karacaören’de Şehit Ömer Halis Demir Caddesi ile Gazi Meclis Caddesi arasındaki 75.629 m² Kent Park içinde dört kafeterya yeniden ihaleye çıkarıldı.",
-        "Her yapı en çok 250 m², tek kat ve Hmax 4,50 metre olacak. Yapım maliyetini yüklenici karşılayacak; işletmeler 10 yıllık üst yapı kullanım hakkıyla çalıştırılıp süre sonunda belediyeye devredilecek.",
-        "İhale 18 Kasım 2026’da yapılacak. İlk iki işletmenin aylık muhammen kirası 180.000 TL, diğer iki işletmenin 150.000 TL artı KDV. İhale sonuçlanmadan yüklenici, inşa başlangıcı ve açılış kesinleşmiş sayılmaz."
-      ],
-      "buyer": "Kent Park çevresinde konut alırken projeyi çevresel donatı sinyali olarak görün; ihale sonucunu ve yapım başlangıcını görmeden kesin değer artışı varsaymayın.",
-      "seller": "“Dört kafeterya yapılacak” yerine 18 Kasım’da yap-işlet-devret ihalesine çıkacağını ve sonucun henüz belli olmadığını söyleyin.",
-      "investor": "Ticari hareket potansiyelini değerlendirin; fakat ihale sonucu, yatırım süresi, kira yükü ve işletme fizibilitesi kesinleşmeden gelir varsayımı kurmayın.",
-      "topics": [
-        "dukkan",
-        "kira",
-        "mevzuat"
-      ],
-      "regions": [
-        {
-          "scope": "settlement",
-          "province": "Çanakkale",
-          "province_code": "17",
-          "district": "Merkez",
-          "settlement": "Karacaören / Cevatpaşa",
-          "label": "Çanakkale Merkez / Karacaören-Kent Park"
         }
       ]
     },
@@ -432,6 +279,162 @@
           "district": "Çan",
           "settlement": "Osmanefendi",
           "label": "Çan / Osmanefendi"
+        }
+      ]
+    },
+    {
+      "id": "imar-kanunu-18-23-aym-iptal-2026-11-27",
+      "title": "ÖNEMLİ · Mahkemece iptal edilen 18. madde uygulamalarında kullanılan telafi hükmü iptal edildi.",
+      "summary": "Anayasa Mahkemesi, iptal edilen parselasyonun eski hâle döndürülememesi durumunda eşdeğer tahsis veya rayiç bedel ödemesine dayanak oluşturan İmar Kanunu 18/23 hükmünü iptal etti; karar 27 Ağustos 2027’de yürürlüğe girecek.",
+      "event_date": "2026-11-27",
+      "published_at": "2026-11-27",
+      "expires_at": "2027-08-27",
+      "category": "Parselasyon ve mevzuat",
+      "status": "AYM iptal kararı · yürürlük 2027-08-27",
+      "source_name": "Resmî Gazete / Anayasa Mahkemesi",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-25.pdf",
+      "body": [
+        "Anayasa Mahkemesi 4 Haziran 2026 tarihli E.2025/237, K.2026/130 sayılı kararıyla 3194 sayılı İmar Kanunu'nun 18. maddesinin yirmi üçüncü fıkrasını iptal etti; karar 27 Kasım 2026 tarihli Resmî Gazete'de yayımlandı.",
+        "İptal edilen fıkra, mahkemece iptal edilen arazi ve arsa düzenlemesinde eski parselin fiilen geri döndürülememesi hâlinde yeniden imar uygulaması yapılması, eşdeğer yer tahsisi veya bedel ödenmesi seçeneklerini düzenliyordu.",
+        "Hüküm, yayımından dokuz ay sonra 27 Ağustos 2027'de yürürlükten kalkacak. Bu tarihe kadar mevcut hüküm yürürlüktedir; ayrıca yeni bir kanuni düzenleme yapılabilir."
+      ],
+      "buyer": "Daha önce 18. madde uygulaması görmüş ve dava konusu olmuş parsellerde yalnız tapu kaydına değil, iptal kararına ve uygulamanın geri dönüş biçimine ilişkin belediye dosyasına da bakın.",
+      "seller": "Mahkeme iptali bulunan parsellerde eşdeğer tahsis veya bedel seçeneğini kesinleşmiş bir sonuç gibi sunmayın; dosyanın safhasını ve 27 Ağustos 2027 geçiş tarihini açıklayın.",
+      "investor": "Parselasyon davası bulunan taşınmazlarda hukuki ve zamansal belirsizlik artabilir; değerlemede uygulama dosyası, dava kararı ve olası yeni düzenleme için ayrı risk payı düşünün.",
+      "topics": [
+        "arsa",
+        "satis",
+        "mevzuat"
+      ],
+      "regions": [
+        {
+          "scope": "province",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "label": "Çanakkale ili"
+        }
+      ]
+    },
+    {
+      "id": "karacaoren-isiklar-trafo-yesil-alan-aski-2026-11-23",
+      "title": "ÖNEMLİ · Karacaören–Işıklar’da trafo ve eşdeğer yeşil alan düzenlemesi askıya çıktı.",
+      "summary": "Çanakkale Belediye Meclisinin kabul ettiği UİP-171155800 numaralı 1/1.000 ölçekli değişiklik, Karacaören ve Işıklar’daki muhtelif parsellerde trafo alanları ile eşdeğer yeşil alanları yeniden düzenliyor; askı 23 Aralık’ta sona erecek.",
+      "event_date": "2026-11-23",
+      "published_at": "2026-11-23",
+      "expires_at": "2026-12-23",
+      "category": "İmar ve plan",
+      "status": "Onaylı plan değişikliği · askıda",
+      "source_name": "Çanakkale Belediyesi",
+      "source_url": "https://www.canakkale.bel.tr/tr/sayfa/1346-imar-aski-panosu/772-2026-imar-aski-panosu",
+      "body": [
+        "Çanakkale Belediye Meclisi 9 Kasım 2026 tarihli 153 sayılı kararla Karacaören ve Işıklar mahallelerindeki muhtelif parselleri kapsayan 1/1.000 ölçekli uygulama imar planı değişikliğini kabul etti.",
+        "UİP-171155800 numaralı plan; trafo alanlarının planlanması ve karşılığında eşdeğer yeşil alan ayrılmasına yöneliktir. Belediye askı panosuna göre ilan 23 Kasım-23 Aralık 2026 arasındadır.",
+        "Bu duyuru genel bir emsal veya kat artışı değildir. Etkinin parsel bazında anlaşılması için askı paftasıyla taşınmazın çakıştırılması gerekir; erişilebilen metinde etkilenen tüm parsellerin makinece okunabilir listesi yer almıyor."
+      ],
+      "buyer": "Karacaören veya Işıklar’da alım öncesi parseli UİP-171155800 paftasıyla çakıştırın; trafo komşuluğu, yeşil alan sınırı ve yapı yaklaşma mesafelerini yazılı imar durumuyla doğrulayın.",
+      "seller": "Plan değişikliğini genel bir yapılaşma artışı olarak pazarlamayın; yalnızca paftada gerçekten etkilenen parseller için somut etkisini anlatın.",
+      "investor": "Trafo ve yeşil alan konumu bazı parsellerin kullanılabilir alanını veya yakın çevre niteliğini değiştirebilir; 23 Aralık öncesi pafta ve itiraz dosyasını inceleyin.",
+      "topics": [
+        "arsa",
+        "konut",
+        "satis",
+        "mevzuat"
+      ],
+      "regions": [
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Merkez",
+          "settlement": "Karacaören",
+          "label": "Çanakkale Merkez / Karacaören"
+        },
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Merkez",
+          "settlement": "Işıklar",
+          "label": "Çanakkale Merkez / Işıklar"
+        }
+      ]
+    },
+    {
+      "id": "cevatpasa-589-57-kat-karsiligi-yeniden-ihale-2026-12-16",
+      "title": "Cevatpaşa 589 ada 57 parselde dört katlı konut işi yeniden ihaleye çıkarıldı.",
+      "summary": "Çanakkale Belediyesi, 288,17 m² belediye parselinde dört katlı konut yapımını kat karşılığı yöntemle 16 Aralık’ta yeniden ihale edecek; tahmini iş bedeli 31,86 milyon TL.",
+      "event_date": "2026-12-16",
+      "published_at": "2026-11-27",
+      "expires_at": "2026-12-16",
+      "category": "Yeni konut projesi",
+      "status": "Yenilenen kat karşılığı yapım ihalesi",
+      "source_name": "Çanakkale Belediyesi İhale İlanları",
+      "source_url": "https://www.canakkale.bel.tr/tr/sayfa/1425-ihale-ilanlari/256-ihale-ilanlari",
+      "body": [
+        "Mülkiyeti Çanakkale Belediyesine ait Cevatpaşa Mahallesi Albay Hakkı Burak Sokak'taki 589 ada 57 parsel, mevcut imar durumuna göre dört katlı konut projesi ve kat karşılığı yapım işi için ihaleye çıkarıldı.",
+        "288,17 m² yüzölçümlü parsel için kapalı teklif ihalesi 16 Aralık 2026 saat 14.00'te yapılacak; tahmini iş bedeli 31.861.626,30 TL, geçici teminat 955.848,79 TL olarak ilan edildi.",
+        "Aynı parsel ve bedel için 11 Kasım 2026 tarihli önceki ihale ilanı bulunuyordu; yeni ilan yeniden ihale niteliğinde. Yeni ilan metni önceki sürecin neden sonuçlanmadığını açıklamıyor ve ihale sonucu kesinleşmiş proje veya satış fiyatı değildir."
+      ],
+      "buyer": "Yakın çevredeki konut arzını izleyin; ihale sonucu, belediyeye bırakılacak bağımsız bölümler ve ruhsat projesi netleşmeden teslim tarihi veya satış fiyatı varsaymayın.",
+      "seller": "Cevatpaşa’daki portföy görüşmelerinde bunu sınırlı ölçekli olası yeni arz olarak anlatın; ihale aşamasını tamamlanmış proje gibi sunmayın.",
+      "investor": "Muhammen iş bedelini arsa veya bağımsız bölüm piyasa değeriyle karıştırmayın; ihale sonucu ve kat paylaşım oranı açıklandığında fizibiliteyi yeniden kurun.",
+      "topics": [
+        "arsa",
+        "konut",
+        "satis"
+      ],
+      "regions": [
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Merkez",
+          "settlement": "Cevatpaşa",
+          "label": "Çanakkale Merkez / Cevatpaşa"
+        }
+      ]
+    },
+    {
+      "id": "karabiga-zeytinlik-ulamci-arsa-satis-ihale-2026-12-07",
+      "title": "Karabiga’da ticaret+konut ve konut imarlı iki belediye arsası satışa çıkıyor.",
+      "summary": "Karabiga Belediyesi, Zeytinlik’te 407,77 m² ticaret+konut ve Ulamcı’da 2.295,31 m² konut imarlı iki arsayı 7 Aralık’ta açık artırmayla satacak.",
+      "event_date": "2026-12-07",
+      "published_at": "2026-11-24",
+      "expires_at": "2026-12-07",
+      "category": "Taşınmaz satışı",
+      "status": "Belediye satış ihalesi",
+      "source_name": "Resmî Gazete / Karabiga Belediyesi",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261124-3-4.pdf",
+      "body": [
+        "Karabiga Belediyesi 24 Kasım 2026 tarihli ilanla iki imarlı arsayı 7 Aralık 2026 günü açık teklif usulüyle satacağını duyurdu.",
+        "Zeytinlik Mahallesi 440 ada 32 parsel 407,77 m², ticaret+konut alanı, E=1,00 ve H=7,50 m koşuluyla 8.000.000 TL muhammen bedelle; Ulamcı Mahallesi 477 ada 5 parsel 2.295,31 m², konut alanı, E=1,20 ve H=12,50 m koşuluyla 29.000.000 TL muhammen bedelle ihaleye çıkıyor.",
+        "İlan bedelleri yaklaşık olarak sırasıyla 19.619 TL/m² ve 12.635 TL/m² arsa birim fiyatına denk gelir; bunlar gerçekleşmiş satış emsali değil, başlangıç niteliğindeki muhammen bedellerdir."
+      ],
+      "buyer": "İhaleye girecek alıcılar plan notu, çekme mesafesi, altyapı bağlantısı, KDV/harçlar ve teminat koşullarını şartnameden ayrıca kontrol etsin.",
+      "seller": "Yakındaki portföyleri fiyatlarken muhammen bedelleri kesin piyasa emsali saymayın; ihale sonucu ve ödeme koşullarını bekleyin.",
+      "investor": "İki parsel farklı fonksiyon ve yapılaşma hakkına sahip; teklif karşılaştırmasını yalnız m² bedeliyle değil, emsale esas inşaat alanı ve geliştirme maliyetiyle yapın.",
+      "topics": [
+        "arsa",
+        "konut",
+        "dukkan",
+        "satis"
+      ],
+      "regions": [
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Biga",
+          "settlement": "Zeytinlik",
+          "label": "Biga / Karabiga / Zeytinlik"
+        },
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Biga",
+          "settlement": "Ulamcı",
+          "label": "Biga / Karabiga / Ulamcı"
         }
       ]
     }
