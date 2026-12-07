@@ -1,72 +1,91 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T05:49:54.878Z",
+  "updated_at": "2026-12-07T05:14:21.753Z",
   "items": [
     {
-      "id": "dogal-sit-tarimsal-agac-dikimi-ilke-153-2026",
-      "title": "ÖNEMLİ · Doğal sit içindeki tarım arazilerinde ağaç dikimi için izin süreci belirli koşullarda sadeleştirildi.",
-      "summary": "153 sayılı İlke Kararı, kesin korunacak hassas alanlar ve I. derece doğal sitler dışındaki tarım lejantlı sit alanlarında belirli koşullarla ağaç dikimi için ayrıca Bölge Komisyonu kararı aranmayacağını düzenledi.",
-      "event_date": "2026-11-03",
-      "published_at": "2026-11-03",
-      "expires_at": "2027-02-28",
-      "category": "Sit ve tarım mevzuatı",
-      "status": "Yürürlükte · resmî ilke kararı",
-      "source_name": "Resmî Gazete · Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
-      "source_url": "https://www.resmigazete.gov.tr/03.11.2026",
+      "id": "ezine-camikebir-kent-meydani-10-isyeri-kira-ihalesi-2026-12",
+      "title": "Ezine Kent Meydanı’ndaki 10 belediye işyeri iki oturumda kiraya çıkarıldı.",
+      "summary": "Camikebir Mahallesi 355 ada 1 parseldeki 30–45 m² işyerleri 11 ve 15 Aralık’ta açık teklif usulüyle ihale edilecek; aylık muhammen kiralar 25.000–30.000 TL.",
+      "event_date": "2026-12-11",
+      "published_at": null,
+      "expires_at": "2026-12-15",
+      "category": "Ticari taşınmaz kiralaması",
+      "status": "Belediye kiralama ihalesi",
+      "source_name": "Ezine Belediyesi",
+      "source_url": "https://www.ezine.bel.tr/images/files/02122026/%C4%B0hale%20%C4%B0lan%C4%B1.pdf",
       "body": [
-        "26 Ekim 2026 tarihli 153 sayılı İlke Kararı, 3 Kasım 2026 tarihli Resmî Gazete’de yayımlandı.",
-        "Kesin korunacak hassas alanlar ve I. derece doğal sit alanları hariç olmak üzere, yürürlükteki planda tarım lejantında kalan doğal sit alanlarında iş makinesi kullanılmaması, topografyanın bozulmaması ve yöresel doğal bitki örtüsüne uygun tür seçilmesi şartlarıyla ağaç dikimi için ayrıca Tabiat Varlıklarını Koruma Bölge Komisyonu kararı gerekmiyor.",
-        "Sondaj, kuyu, sulama sistemi, tel çit ve duvar gibi sonraki fizikî müdahaleler ise yine Bölge Komisyonunun değerlendirmesine tabi. Karar yapılaşma hakkı veya otomatik altyapı izni vermiyor."
+        "Ezine Belediyesi, Camikebir Mahallesi 355 ada 1 parseldeki Kent Meydanında bulunan 10 zemin kat işyerini 2886 sayılı Kanunun 45. maddesine göre açık teklif usulüyle kiraya çıkarıyor.",
+        "Dört işyeri 11 Aralık 2026 saat 11.00–11.15, altı işyeri 15 Aralık 2026 saat 11.00–11.25 arasında ihale edilecek. Alanlar 30–45 m²; aylık muhammen kiralar 25.000–30.000 TL, yıllık karşılıklar 300.000–360.000 TL ve her bağımsız bölüm için geçici teminat 100.000 TL.",
+        "İlan ayrıca 3.000.000–5.000.000 TL arasında devir-teslim depozito bedelleri öngörüyor. Şartname ve başvuru süreleri her oturumdan önce dolduğu için yalnız kira bedeli değil, toplam giriş maliyeti ve kullanım koşulları da incelenmelidir."
       ],
-      "buyer": "Doğal sitli tarla alımında sit derecesini ve plandaki tarım lejantını yazılı teyit edin; ağaç dikimi ile kuyu, sulama, çit ve yapı izinlerini birbirinden ayırın.",
-      "seller": "“İzin gerekmiyor” ifadesini bütün müdahaleler için kullanmayın; kolaylık yalnızca karardaki koşulları sağlayan ağaç dikimi işlemiyle sınırlı.",
-      "investor": "Bahçe veya zeytinlik senaryosunda ağaçlandırma kolaylığını dikkate alabilirsiniz; ancak su, çevreleme ve yapı yatırımlarını ayrı izin ve maliyet kalemleriyle hesaplayın.",
+      "buyer": "Kent Meydanı çevresinde dükkân satın alırken bu ihaledeki muhammen kiraları gerçekleşmiş kira emsali saymayın; ihale sonuçlarını ve dükkânların konum farklarını bekleyin.",
+      "seller": "Yakın ticari portföylerde 25.000–30.000 TL rakamlarını doğrudan piyasa kirası olarak kullanmayın; bunlar belediyenin başlangıç bedelleridir.",
+      "investor": "Katılım düşünülüyorsa yüksek devir-teslim depozitosunu, şartname bedelini, vergileri ve işletme sermayesini kira yüküyle birlikte nakit akışına ekleyin.",
       "topics": [
-        "arsa",
-        "tarla",
-        "satis",
-        "mevzuat"
+        "dukkan",
+        "kira"
       ],
       "regions": [
         {
-          "scope": "province",
+          "scope": "settlement",
           "province": "Çanakkale",
           "province_code": "17",
-          "label": "Çanakkale doğal sit alanları"
+          "district": "Ezine",
+          "settlement": "Camikebir",
+          "label": "Ezine / Camikebir / Kent Meydanı"
         }
       ]
     },
     {
-      "id": "osb-tahsis-pay-devri-ust-hakki-2026-11-06",
-      "title": "ÖNEMLİ · OSB parsellerinde tahsis, şirket payı devri ve üst hakkı kuralları değişti.",
-      "summary": "Bakanlık onayı olmadan tahsisli şirket paylarında toplam yüzde 49’u aşan değişiklik tahsis iptali riski doğuracak; üst hakkı devredilemeyecek ve ayrı taşınmaz olarak kaydedilemeyecek.",
-      "event_date": "2026-11-06",
-      "published_at": "2026-11-06",
-      "expires_at": "2027-03-31",
-      "category": "OSB ve sanayi taşınmazları",
-      "status": "Yürürlükte · yönetmelik değişikliği",
-      "source_name": "Resmî Gazete · Sanayi ve Teknoloji Bakanlığı",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261106-1.htm",
+      "id": "kucukkuyu-mihli-gokcetepe-yesilyurt-imar-gundemi-2026-12-07",
+      "title": "ÖNEMLİ · Küçükkuyu’da Mıhlı, Gökçetepe ve Yeşilyurt’u ilgilendiren dört taşınmaz ve imar dosyası meclis gündemine alındı.",
+      "summary": "Mıhlı 295 ada 2 parseldeki belediye hissesi; Gökçetepe’de iki ayrı uygulama imar planı değişikliği ve Yeşilyurt 243 ada doğusundaki spor alanı çevresine ilişkin plan değişikliği 7 Aralık meclis gündeminde.",
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-03",
+      "expires_at": "2026-12-14",
+      "category": "İmar ve belediye taşınmazı",
+      "status": "Meclis gündemi · karar bekleniyor",
+      "source_name": "Küçükkuyu Belediyesi",
+      "source_url": "https://www.kucukkuyu.bel.tr/2026-yili-aralik-ayi-meclis-gundemi-ilani/",
       "body": [
-        "Organize Sanayi Bölgeleri Uygulama Yönetmeliğindeki değişiklikler 6 Kasım 2026’da yayımlanarak yürürlüğe girdi.",
-        "Ön tahsis veya arsa tahsisi yapılan şirketin paylarında Bakanlık onayı alınmadan toplam yüzde 49’u aşan ortaklık değişikliği yapılması tahsisin iptaline yol açabilecek. Ön tahsis devri amacıyla izinsiz şirket hissesi devri tespit edilirse ön tahsis iptal edilecek.",
-        "OSB parsellerindeki üst hakkı bağımsız ve sürekli nitelikte olmayacak, ayrı bir taşınmaz olarak tapuya kaydedilemeyecek ve devredilemeyecek. İş yeri açma ve çalışma ruhsatlarının çevrim içi sistemde elektronik imzalanması da zorunlu hale geldi."
+        "Küçükkuyu Belediye Meclisinin 7 Aralık 2026 saat 15.00 toplantı gündeminde Mıhlı Mahallesi 295 ada 2 parseldeki belediye hissesi ile üç uygulama imar planı dosyası bulunuyor.",
+        "Plan dosyaları Gökçetepe Mahallesi 267 adanın batısı ve çevresi, 133 ada 29 parselin kuzeyindeki yaya yolu ile Yeşilyurt Mahallesi 243 ada doğusundaki spor alanı ve çevresini kapsıyor. Yeşilyurt dosyası 20 sayılı İmar Komisyonu raporuyla meclise geliyor.",
+        "Bunlar henüz kesinleşmiş plan kararları değildir. Meclis kararı, onaylı pafta ve varsa askı ilanı yayımlanmadan fonksiyon, emsal, yol veya belediye hissesi hakkında kesin sonuç çıkarılmamalıdır."
       ],
-      "buyer": "OSB’de fabrika veya şirket hissesi alırken yalnız tapuya bakmayın; tahsis sözleşmesi, Bakanlık ve OSB izinleri ile geçmiş pay değişikliklerini birlikte inceleyin.",
-      "seller": "Şirket hissesi üzerinden parsel devrini serbest bir taşınmaz satışı gibi sunmayın; yüzde 49 eşiği ve izin şartlarını işlem modeline başlamadan kontrol edin.",
-      "investor": "Üst hakkını bağımsız ve serbestçe devredilebilir bir varlık gibi değerlemeyin; tahsis süresi, OSB onayı ve katılımcının devam eden sorumluluklarını modele ekleyin.",
+      "buyer": "Bu alanlarda alım veya kapora öncesi meclis kararını ve onaylı plan paftasını bekleyin; belediye hissesi ve yaya yolu etkisini parsel bazında yazılı doğrulayın.",
+      "seller": "Gündemi kesinleşmiş imar hakkı ya da belediye hissesinin satış kararı gibi sunmayın; karar ve askı aşamasını açıkça ayırın.",
+      "investor": "Yeşilyurt ve Gökçetepe dosyalarında kullanım ve ulaşım kararları değişebilir; fizibiliteyi karar ve plan notları yayımlandıktan sonra güncelleyin.",
       "topics": [
         "arsa",
+        "konut",
         "dukkan",
         "satis",
         "mevzuat"
       ],
       "regions": [
         {
-          "scope": "province",
+          "scope": "settlement",
           "province": "Çanakkale",
           "province_code": "17",
-          "label": "Çanakkale ilindeki organize sanayi bölgeleri"
+          "district": "Ayvacık",
+          "settlement": "Mıhlı",
+          "label": "Ayvacık / Küçükkuyu / Mıhlı"
+        },
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Ayvacık",
+          "settlement": "Gökçetepe",
+          "label": "Ayvacık / Küçükkuyu / Gökçetepe"
+        },
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Ayvacık",
+          "settlement": "Yeşilyurt",
+          "label": "Ayvacık / Küçükkuyu / Yeşilyurt"
         }
       ]
     },
