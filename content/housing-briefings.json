@@ -1,7 +1,158 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T05:14:21.753Z",
+  "updated_at": "2026-12-14T05:35:51.040Z",
   "items": [
+    {
+      "id": "toki-canakkale-7-arsa-acik-artirma-2026-12",
+      "title": "ÖNEMLİ · TOKİ, Ayvacık, Gelibolu ve Merkez’deki yedi arsayı açık artırmayla satışa çıkarıyor.",
+      "summary": "Kösedere, Tuzla, Burhanlı, Işıklar, Karacaören ve Sarıcaeli’deki 1.483–9.929 m² taşınmazların muhammen bedelleri 5,2–57,2 milyon TL; açık artırmalar 22–24 Aralık 2026 tarihlerinde.",
+      "category": "Taşınmaz satışı",
+      "status": "TOKİ açık artırma ilanı",
+      "source_name": "Toplu Konut İdaresi Başkanlığı",
+      "source_url": "https://www.toki.gov.tr/haber/toki-65-ilde-883-arsayi-acik-artirmayla-satisa-sunuyor",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-07",
+      "expires_at": "2026-12-24",
+      "body": [
+        "TOKİ’nin 7 Aralık 2026 tarihli satış listesinde Çanakkale’den yedi taşınmaz bulunuyor: Ayvacık Kösedere 338/22 (8.613,28 m², 35,8 milyon TL), Ayvacık Tuzla 146/24 (1.483,43 m², 5,2 milyon TL), Gelibolu Burhanlı 165/29 (9.929,22 m², 19,9 milyon TL) ve 292/1 (4.052,95 m², 9 milyon TL).",
+        "Merkezde Işıklar 136/34 küçük sanayi alanı 31 milyon TL, satış listesinde “Karaören” olarak yazılan 257/10 küçük sanayi alanı 57,2 milyon TL ve Sarıcaeli 144/179 kentsel gelişme alanı 24,5 milyon TL muhammen bedelle listelendi. Merkez parsellerinin büyüklükleri sırasıyla 2.580,07 m², 3.263,17 m² ve 6.101,72 m².",
+        "Genel satış koşulu yüzde 25 peşin ve 48 ay vade; yıllık artış koşulları şartnamede incelenmelidir. Muhammen bedeller gerçekleşmiş emsal değildir; açık artırmada oluşan nihai bedel ve satışın tamamlanması ayrıca izlenmelidir."
+      ],
+      "buyer": "Plansız veya tarım alanı niteliğindeki taşınmazlarda yapılaşma beklentisiyle teklif vermeyin; plan, tarım/orman durumu, yol ve altyapıyı parsel bazında doğrulayın.",
+      "seller": "Yakın portföylerde TOKİ muhammen bedelini doğrudan piyasa emsali kullanmayın; kullanım kararı, parsel büyüklüğü ve ihale sonucu farklılaşabilir.",
+      "investor": "Küçük sanayi parsellerinde emsale esas alan ve geliştirme maliyetini; plansız parsellerde izin ve bekleme riskini vade maliyetiyle birlikte hesaplayın.",
+      "topics": [
+        "arsa",
+        "tarla",
+        "dukkan",
+        "satis",
+        "finansman"
+      ],
+      "regions": [
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Ayvacık",
+          "settlement": "Kösedere",
+          "label": "Ayvacık / Kösedere"
+        },
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Ayvacık",
+          "settlement": "Tuzla",
+          "label": "Ayvacık / Tuzla"
+        },
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Gelibolu",
+          "settlement": "Burhanlı",
+          "label": "Gelibolu / Burhanlı"
+        },
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Merkez",
+          "settlement": "Işıklar",
+          "label": "Çanakkale Merkez / Işıklar"
+        },
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Merkez",
+          "settlement": "Karacaören",
+          "label": "Çanakkale Merkez / Karacaören"
+        },
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Merkez",
+          "settlement": "Sarıcaeli",
+          "label": "Çanakkale Merkez / Sarıcaeli"
+        }
+      ]
+    },
+    {
+      "id": "lapseki-gazisuleymanpasa-391-1-plan-aski-2026-12",
+      "title": "Lapseki Gazi Süleyman Paşa 391 ada 1 parselin 1/1.000 plan tadilatı onaylandı ve askıya çıktı.",
+      "summary": "Lapseki Belediye Meclisinin 2 Aralık 2026 tarihli 2026/071 sayılı kararıyla onaylanan uygulama imar planı tadilatı 7 Aralık 2026–7 Ocak 2027 arasında askıda.",
+      "category": "İmar ve plan",
+      "status": "Onaylı plan değişikliği · askıda",
+      "source_name": "Lapseki Belediyesi",
+      "source_url": "https://lapseki.bel.tr/duyuru/lapseki-belediye-baskanligindan-duyurulur",
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-02",
+      "expires_at": "2027-01-07",
+      "body": [
+        "Lapseki Belediye Meclisi, Gazi Süleyman Paşa Mahallesi 391 ada 1 parsele yönelik 1/1.000 ölçekli Revizyon Uygulama İmar Planı tadilatını 2 Aralık 2026 tarihli ve 2026/071 sayılı kararla onayladı.",
+        "Plan 7 Aralık 2026’dan 7 Ocak 2027 mesai sonuna kadar belediye ve mahalle muhtarlığı ilan panosunda askıda tutulacak.",
+        "Belediyenin çevrim içi duyurusunda fonksiyon, emsal, kat ve çekme mesafesi ayrıntıları yer almıyor; bu nedenle değerleme veya pazarlama öncesi onaylı pafta ve plan notları belediyeden alınmalıdır."
+      ],
+      "buyer": "391/1 veya yakın çevresinde alım yaparken yalnız askı duyurusuyla yetinmeyin; fonksiyon, yapılaşma koşulu ve yol/donatı etkisini onaylı paftadan doğrulayın.",
+      "seller": "Plan tadilatını otomatik değer artışı veya kesin yeni yapı hakkı olarak sunmayın; pafta ve plan notlarında doğrulanabilen sonucu aktarın.",
+      "investor": "Askı süresindeki itiraz ihtimalini ve planın kesinleşme tarihini fizibilite takvimine ekleyin.",
+      "topics": [
+        "arsa",
+        "konut",
+        "dukkan",
+        "satis",
+        "mevzuat"
+      ],
+      "regions": [
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Lapseki",
+          "settlement": "Gazi Süleyman Paşa",
+          "label": "Lapseki / Gazi Süleyman Paşa"
+        }
+      ]
+    },
+    {
+      "id": "gelibolu-gazisuleymanpasa-800-18-madde-aski-2026-12",
+      "title": "ÖNEMLİ · Gelibolu Gazi Süleyman Paşa’da 800 adadaki 26 parsel için 18. madde uygulaması askıya çıktı.",
+      "summary": "800 ada 12–36 parselleri kapsayan parselasyon planı ve dağıtım cetvelleri onaylandı; konut, ticaret+konut, yol, park, otopark ve trafo alanlarını içeren uygulama 7 Aralık 2026–5 Ocak 2027 arasında askıda.",
+      "category": "Parselasyon ve 18. madde",
+      "status": "Onaylı parselasyon · askıda",
+      "source_name": "Gelibolu Belediyesi",
+      "source_url": "https://www.gelibolu.bel.tr/ilanlar/",
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-07",
+      "expires_at": "2027-01-05",
+      "body": [
+        "Gelibolu Belediye Encümeninin 17 Kasım 2026 tarihli ve 3806 sayılı kararıyla Gazi Süleyman Paşa Mahallesi 800 ada 12–36 parseller için hazırlanan arsa ve arazi düzenlemesi, parselasyon planı ve dağıtım cetvelleri tasdik edildi.",
+        "Düzenleme sahasında imar yolu, konut alanı, ticaret+konut alanı, trafo, otopark ve park kullanımları bulunuyor. Askı 7 Aralık 2026’da başladı ve 5 Ocak 2027 mesai sonunda bitecek.",
+        "Yeni ada-parsel, tahsis yeri, kesinti ve kullanım sonuçları dağıtım cetvelinden görülmeden eski tapu alanı veya mevcut cephe üzerinden değerleme yapılmamalıdır."
+      ],
+      "buyer": "800 adadaki taşınmazlarda kapora veya devir öncesi dağıtım cetvelini, yeni tahsisi, DOP/kesinti oranını ve varsa itirazı belediyeden yazılı alın.",
+      "seller": "Eski parsel numarası ve brüt alanı kesin satış bilgisi gibi kullanmayın; yeni tahsis ve kullanım kararını alıcıya açıkça gösterin.",
+      "investor": "Konut ve ticaret+konut fonksiyonları farklı değer yaratabilir; fizibiliteyi yeni parsel, cephe, donatı komşuluğu ve tescil sürecine göre yenileyin.",
+      "topics": [
+        "arsa",
+        "konut",
+        "dukkan",
+        "satis",
+        "mevzuat"
+      ],
+      "regions": [
+        {
+          "scope": "settlement",
+          "province": "Çanakkale",
+          "province_code": "17",
+          "district": "Gelibolu",
+          "settlement": "Gazi Süleyman Paşa",
+          "label": "Gelibolu / Gazi Süleyman Paşa"
+        }
+      ]
+    },
     {
       "id": "ezine-camikebir-kent-meydani-10-isyeri-kira-ihalesi-2026-12",
       "title": "Ezine Kent Meydanı’ndaki 10 belediye işyeri iki oturumda kiraya çıkarıldı.",
